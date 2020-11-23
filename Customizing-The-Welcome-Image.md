@@ -15,7 +15,7 @@ so should look like this after
 ![](https://user-images.githubusercontent.com/12632936/100019586-eaf86a80-2da3-11eb-8d30-6394b7238171.png)
 ![](https://user-images.githubusercontent.com/12632936/100019096-20e91f00-2da3-11eb-981d-b1e70f698b23.png)
 
-7. Done
+7. Save your work and you are Done
 
 
  
