@@ -7,6 +7,10 @@
 ![](https://user-images.githubusercontent.com/12632936/100016478-162c8b00-2d9f-11eb-97f7-30a54668b2d1.png)
 5. Change the file name to `<font-name>.ttf` and the Style Type example `Bold, Italic, Light` 
 ![](https://user-images.githubusercontent.com/12632936/100017448-85ef4580-2da0-11eb-8d4f-c2ca7c7e4292.png)
-6 now let's add this font to our image Search for `ctx.font` and change it to what we in Step 5
+6. Search for `ctx.font` (there is 2 of them) and edit the font to what you set in the `family: <Name> <style>` (there is 2 of them) in Step 5 like so should look like this after
+![](https://user-images.githubusercontent.com/12632936/100019586-eaf86a80-2da3-11eb-8d30-6394b7238171.png)
+![](https://user-images.githubusercontent.com/12632936/100019096-20e91f00-2da3-11eb-981d-b1e70f698b23.png)
+7. Done
+
 
  
