@@ -11,7 +11,6 @@
 ![](https://user-images.githubusercontent.com/12632936/100017448-85ef4580-2da0-11eb-8d4f-c2ca7c7e4292.png)
 
 6. Search for `ctx.font` (there is 2 of them) and edit the font to what you set in the `family: <Name> <style>` in Step 5 
-so should look like this after
 ![](https://user-images.githubusercontent.com/12632936/100019586-eaf86a80-2da3-11eb-8d30-6394b7238171.png)
 ![](https://user-images.githubusercontent.com/12632936/100019096-20e91f00-2da3-11eb-981d-b1e70f698b23.png)
 
