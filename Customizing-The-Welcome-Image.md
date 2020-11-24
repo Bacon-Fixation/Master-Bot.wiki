@@ -1,5 +1,16 @@
-### Adding/Changing Fonts
+### Changing Background Image
+- JPEG
+1. Find(or make) an image that you like 
+2. Rename your Image to `wallpaper.jpg`
+3. Move/Replace the old wallpaper inside '/Master-Bot/resources/welcome/' folder   
 
+
+
+
+
+
+
+### Adding/Changing Fonts
 
 1. Find a Font that you like, you can Browse [Google Fonts](https://fonts.google.com/?preview.text=&preview.text_type=custom).
 2. Take Note the of the Font Name and Style Type![](https://user-images.githubusercontent.com/12632936/100015517-b84b7380-2d9d-11eb-90ac-a1bcfc62c92c.PNG)
