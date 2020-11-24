@@ -2,7 +2,8 @@
 *  **JPEG** (Recommended Format)
 > 1. Find(or make) an image that you like 
 > 2. Rename your Image to `wallpaper.jpg`
-> 3. Move/Replace the old wallpaper inside '/Master-Bot/resources/welcome/' folder   
+> 3. Move/Replace the old wallpaper inside '/Master-Bot/resources/welcome/' folder with your disired image
+> 4. Done
 
 
 
