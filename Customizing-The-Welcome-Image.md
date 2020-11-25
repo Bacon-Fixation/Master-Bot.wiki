@@ -1,3 +1,6 @@
+### Getting Started 
+>  The welcome image uses Canvas which has a ton of options that you can explore and customize. Some customizations are harder to do than others and this page is here to make it understandable. The options we want to change are inside the `index.js` file that is located in the Master-Bot root folder, which is the same folder that your config.json that you created earlier is in. You can edit `index.js` using your favorite text editor or coding program. The screenshots are from Visual Code Studios but the idea is the same. 
+
 ### Changing Background Image
 *  **JPEG** (Recommended Format)
 easy to change
@@ -6,14 +9,7 @@ easy to change
 > 3. Move/Replace the old wallpaper inside '/Master-Bot/resources/welcome/' folder with your disired image
 > 4. Done
 
-
-
-
-
-
-
 ### Adding/Changing Fonts
-
 > 1. Find a Font that you like, you can Browse [Google Fonts](https://fonts.google.com/?preview.text=&preview.text_type=custom).
 > 2. Take Note of the Font Name and Style Type![](https://user-images.githubusercontent.com/12632936/100015517-b84b7380-2d9d-11eb-90ac-a1bcfc62c92c.PNG)
 > 3. Download the one you like and grab the Font file `<font-name.ttf>` and copy/move to the './Master-Bot/resources/welcome' folder
