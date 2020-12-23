@@ -1,11 +1,11 @@
-> ### Twitch Account ###
+ ### Twitch Account ###
 >
 > 1. A Twitch account is needed, if you don't already have one you can [Click Here](https://www.twitch.tv/signup)
 >
 > 2. Login to Twitch's Dev Portal Dashboard with your Twitch login Info
 https://dev.twitch.tv/console/apps
 
-> ### Creating a Twitch Application ### 
+ ### Creating a Twitch Application ### 
 >
 > 1. Click on 'Register Your Application' in Dev Portal Dashboard.
 >
@@ -17,7 +17,7 @@ https://dev.twitch.tv/console/apps
 >
 > 5. ........make sure you're not a robot then click 'Create'
 
-> ### Getting your Twitch Application Info ###
+ ### Getting your Twitch Application Info ###
 > 1. Now that you have an app created click 'Manage' on your new creation
 >
 > 2. You should now see your Client ID
