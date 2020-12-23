@@ -1,5 +1,5 @@
 # Troubleshooting #
-Here we will cover the common issues some users may encounter when installing the dependencies or running Master-Bot.
+Here we will cover some common issues some users may encounter when installing the dependencies or running Master-Bot.
 ### Getting Started ###
 > Many users copy commands from this bot to their existing bots and get the classic "Cannot read property 'xyz of undefined" or something else is undefined. This happens because this bot uses the master branch of discord.js which has new voice changes. Before opening an issue about the said error please try these 2 solutions:
 >
@@ -25,10 +25,17 @@ Here we will cover the common issues some users may encounter when installing th
 > 1. You can install just the bare essentails `sudo apt-get install -y build-essential` in terminal
 >
 > #### Web Hosts ####
-> Web hosts like [Heroku](https://www.heroku.com/), [Glitch.com](https://glitch.com/), and [repl.it](https://repl.it/) do not give you the ability to install to root folders or allow the use of `sudo` commands.
+> Web hosts like [Heroku](https://www.heroku.com/), [Glitch.com](https://glitch.com/), and [repl.it](https://repl.it/) don't usually have troubles with the dependencies in Master-Bot.
+> 1. Look at the Forums or Support page of the hosting service for people that are using for similar issues
+> 2. Switch to hosting it locally or one of the other web hosting services that are out there
 
-
-
-
+### API Command Issues/Limits ###
+> Some commands need a unique API key/token in order to use them. You need to make sure you have grabbed the correct API type when you created your key/token. Each API has its own limits, some are per minute and others per day
+>  [YouTube v3 API](https://developers.google.com/youtube/v3/getting-started) - 10,000 units per day
+>  [News API](https://newsapi.org/) - 100 requests per day
+>  [Yandex API](https://translate.yandex.com/developers/keys) - Whatever you limit you paid for
+>  [Twitch v6 API](https://dev.twitch.tv/console/apps) - Limit is 800 total calls per minute
+>  [Genius Lyrics API](https://genius.com/api-clients) - No Listed Limit
+>  [Tenor API](https://tenor.com/developer/keyregistration) - No Listed Limit
 
 
