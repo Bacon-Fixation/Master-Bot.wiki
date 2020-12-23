@@ -31,11 +31,11 @@ Here we will cover some common issues some users may encounter when installing t
 
 ### API Command Issues/Limits ###
 > Some commands need a unique API key/token in order to use them. You need to make sure you have grabbed the correct API type when you created your key/token. Each API has its own limits, some are per minute and others per day
->  [YouTube v3 API](https://developers.google.com/youtube/v3/getting-started) - 10,000 units per day
->  [News API](https://newsapi.org/) - 100 requests per day
->  [Yandex API](https://translate.yandex.com/developers/keys) - Whatever you limit you paid for
->  [Twitch v6 API](https://dev.twitch.tv/console/apps) - Limit is 800 total calls per minute
->  [Genius Lyrics API](https://genius.com/api-clients) - No Listed Limit
->  [Tenor API](https://tenor.com/developer/keyregistration) - No Listed Limit
+>  * [YouTube v3 API](https://developers.google.com/youtube/v3/getting-started) - 10,000 units per day
+>  * [News API](https://newsapi.org/) - 100 requests per day
+>  * [Yandex API](https://translate.yandex.com/developers/keys) - Whatever you limit you paid for
+>  * [Twitch v6 API](https://dev.twitch.tv/console/apps) - Limit is 800 total calls per minute
+>  * [Genius Lyrics API](https://genius.com/api-clients) - No Listed Limit
+>  * [Tenor API](https://tenor.com/developer/keyregistration) - No Listed Limit
 
 
