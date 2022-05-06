@@ -94,16 +94,15 @@ sudo adduser DBUser
 ```
 
 #### Add a password to DBUser
-We want to first, login to the db with the user we created earlier with `sudo -u DBUser psql`
-
-we want to run and give it a password.
+Login to the db with the user we created earlier with `sudo -u DBUser psql`
+we want to run the following and give it a password, for this example I'm going with "MySuperSecretPassword" 
 ```
 alter user DBUser with encrypted password 'MySuperSecretPassword';
 ```
-you can run `\q` to exit, you are done with Postgres....
+Run `\q` to exit, you are done with Postgres....
 
 #### The .env File
-now when creating your `.env` file as stated in the [README.md](https://github.com/galnir/Master-Bot#installing-the-nodejs-dependencies), we want to add our newly created database info into `.env`
+When creating your `.env` file as stated in the [README.md](https://github.com/galnir/Master-Bot#installing-the-nodejs-dependencies), we want to add our newly created database info into `.env`
 ```
 DATABASE_URL="postgresql://DBUser:MySuperSecretPassword@localhost:5432/masterBot?schema=public"
 ```
