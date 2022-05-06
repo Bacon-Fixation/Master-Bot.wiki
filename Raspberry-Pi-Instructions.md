@@ -1,8 +1,8 @@
 ## Important
-Since the move to Slash Commands the Raspberry Pi **MUST** be arm64(Pi 3/4) with a Linux OS that is 64 bit Installed
-for this walkthrough of setting up Master-Bot on a Pi I'm using Raspberry OS 
+The Raspberry Pi **MUST** be arm64(Pi 3/4) with a Linux OS that is 64 bit Installed
+for this walkthrough of setting up Master-Bot on a Pi I'm using Raspberry OS, but the gist is the same
 
-### Raspberry OS 64 Bit
+## Raspberry OS 64 Bit
 let's start by checking for updates and install them
 ```
 cd ~
@@ -80,23 +80,29 @@ sudo apt-get update
 sudo apt-get -y install postgresql
 ```
 
-## Setting up Postres
-you can Follow the steps for the 
+### Setting up Postres
 
-### Create a DB
+#### Create a DB
 ```
 sudo -u postgres createdb masterBot
 ```
 
-### Add a User to the DB
+#### Add a User to the DB
 for this example, I'm going with the username of "DBUser"
-`sudo adduser DBUser`
-### Add a password to DBUser
-we need to first, login with the user we created earlier
-`sudo -u DBUser psql`
-now that we are in psql we want to run `alter user DBUser with encrypted password 'MySuperSecretPassword';`
-then run `\q` to exit, you are done with Postgres....
+```
+sudo adduser DBUser
+```
 
+#### Add a password to DBUser
+We want to first, login to the db with the user we created earlier with `sudo -u DBUser psql`
+
+we want to run and give it a password.
+```
+alter user DBUser with encrypted password 'MySuperSecretPassword';
+```
+you can run `\q` to exit, you are done with Postgres....
+
+#### The .env File
 now when creating your `.env` file as stated in the [README.md](https://github.com/galnir/Master-Bot#installing-the-nodejs-dependencies), we want to add our newly created database info into `.env`
 ```
 DATABASE_URL="postgresql://DBUser:MySuperSecretPassword@localhost:5432/masterBot?schema=public"
