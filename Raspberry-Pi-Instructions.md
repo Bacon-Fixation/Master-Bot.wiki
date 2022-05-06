@@ -2,7 +2,7 @@
 The Raspberry Pi **MUST** be arm64(Pi 3/4) with a Linux OS that is 64 bit Installed
 for this walkthrough of setting up Master-Bot on a Pi I'm using Raspberry OS, but the gist is the same
 
-## Raspberry OS 64 Bit
+## Getting Started
 let's start by checking for updates and install them
 ```
 cd ~
