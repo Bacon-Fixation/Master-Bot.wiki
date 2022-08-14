@@ -19,6 +19,6 @@ Inside the "bot/" folder, there is a file called `.env.example.docker` make a co
 
 
 #### Starting Everything
-run `docker compose -f "bot\docker-compose.yml" up -d --build` in **bot/**.
+run `docker compose -f "docker-compose.yml" up -d --build` in **bot/**.
 
 it may take a minute for everything to build but, that is it.
