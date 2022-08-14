@@ -2,9 +2,10 @@
 
 
 #### Installing Docker
-https://docs.docker.com/engine/install/#server
+https://docs.docker.com/engine/install/
 
-#### Installing Docker Compose Plugin
+if you are not using the Desktop version of Docker, you may need to also install the docker compose
+
 https://docs.docker.com/compose/install/
 
 #### Config
@@ -18,5 +19,6 @@ Inside the "bot/" folder, there is a file called `.env.example.docker` make a co
 
 
 #### Starting Everything
-run `docker compose -f "bot\docker-compose.yml" up -d --build` in **bot/**
+run `docker compose -f "bot\docker-compose.yml" up -d --build` in **bot/**.
+
 it may take a minute for everything to build but, that is it.
