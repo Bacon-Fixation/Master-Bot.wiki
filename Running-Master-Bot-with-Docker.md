@@ -1,7 +1,7 @@
 ### Docker Setup 
 
 #### Installing Docker
-I recommend Docker Desktop, but either will work
+I recommend Docker Desktop, but either will work <br>
 https://docs.docker.com/engine/install/ 
 
 if you are not using the Desktop version of Docker, you may need to also install the docker compose plugin <br>
