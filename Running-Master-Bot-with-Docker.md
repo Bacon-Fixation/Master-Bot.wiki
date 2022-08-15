@@ -4,7 +4,7 @@
 #### Installing Docker
 https://docs.docker.com/engine/install/
 
-if you are not using the Desktop version of Docker, you may need to also install the docker compose
+if you are not using the Desktop version of Docker, you may need to also install the docker compose plugin
 
 https://docs.docker.com/compose/install/
 
