@@ -7,6 +7,10 @@ https://docs.docker.com/engine/install/
 if you are not using the Desktop version of Docker, you may need to also install the docker compose plugin <br>
 https://docs.docker.com/compose/install/
 
+#### Configuring application.yml
+Create an [application.yml](https://github.com/freyacodes/lavalink/blob/master/LavalinkServer/application.yml.example) file in the **bot/** folder.<br>
+Changes to the application.yml is not required, and it must be present in **bot/** folder
+
 #### Configuring config.json
 Set up your `config.json` as per the [README](https://github.com/galnir/Master-Bot#important) instructions, <br> but change the 
 `"lava_host": 0.0.0.0` to `"lava_host": "lavalinkDocker"`
