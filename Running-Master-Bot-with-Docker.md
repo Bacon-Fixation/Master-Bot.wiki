@@ -9,7 +9,7 @@ https://docs.docker.com/compose/install/
 
 #### Configuring application.yml
 Create an [application.yml](https://github.com/freyacodes/lavalink/blob/master/LavalinkServer/application.yml.example) file in the **bot/** folder.<br>
-Changes to the application.yml is not required, and it must be present in **bot/** folder
+Changes to the example application.yml is not required, but it must be present in **bot/** folder
 
 #### Configuring config.json
 Set up your `config.json` as per the [README](https://github.com/galnir/Master-Bot#important) instructions, <br> but change the 
